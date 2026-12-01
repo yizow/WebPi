@@ -1,3 +1,6 @@
+![](https://yizheliu.com/mushroom_hor_mok_assembled.jpg =300x)
+![](https://yizheliu.com/mushroom_hor_mok_water_bath.jpg =300x)
+
 # Ingredients - Makes 12 four-ounce foil cups
 
 ## Mushrooms
